@@ -22,7 +22,7 @@ Double check team leader/back up?
 ## Time of Year
 
 Every time of year is a compromise with weather, temperature, crowds, and bugs. Colder temps (September on) have fewer
-bugs. Earlier in the Summer makes getting permits and campsites harder.
+bugs. Earlier in the Summer makes getting permits and campsites harder. June may have more weather.
 
 
 ## Route Planning
@@ -32,6 +32,10 @@ you've got at least a double portage. Outbound on our first trip we did tripple 
 double. Also, there were a couple times we got stuck at portages waiting for the landing to clear. All this is to say:
 take the time Paddle Planner gives you and add about 25% for a better idea of actuall time.
 
+I think getting a "tow" gets us farther and is worth exploring.
+
+Recent burn areas are also a consideration.
+
 
 ### Groups
 
@@ -39,6 +43,8 @@ As a reminder, the maximum group size is 9 people and 4 boats.
 
 
 ## Outfitters
+
+Theses are just the ones I know about, there are plenty.
 
 Piragis (excellent gear!)
 
@@ -49,12 +55,15 @@ Others that provide towing?
 You'll want to select an outfitter that's got the gear (canoe + paddles) and is near where you want to enter. Some
 outfitters provide "towing" (really, they put the canoe in an overhead aluminum rack) that can help you get further out.
 
+Some outfitters have bunkhouses, given entry points are about 4+ hours from the Twin Cities, we probably need to figure
+something out.
+
 
 ## Maps and Apps
 
 Which maps? Which apps?
 
-Thwart bag/map case (see CCS below, pathfinder and original)
+Thwart bag/map case (see CCS below, pathfinder and original).
 
 
 
@@ -114,6 +123,8 @@ mosquitos to gather. This makes getting in and out of the tent efficiently extre
 I've actually been considering single wall and cotton tents to reduce that pain, but they are heavy. I don't think I can
 justify the weight. Though I *might* reconsider this. It may be worth an extra portage trip to have a really comfortable
 shelter.
+
+Also worth checking out: Sky View Tents.
 
 
 ### Bug House / Tarps
@@ -224,6 +235,11 @@ don't, it will make it easier for me to keep up!
 
 
 - [mosquito house?](https://www.aliexpress.us/item/3256812289709685.html?spm=a2g0n.detail.0.0.4c000Kmn0KmnBy&gps-id=storeRecommendH5&scm=1007.18500.511845.0&scm_id=1007.18500.511845.0&scm-url=1007.18500.511845.0&pvid=f001091d-8db2-4ec4-acc1-c9aa863e9cb4&_t=gps-id%3AstoreRecommendH5%2Cscm-url%3A1007.18500.511845.0%2Cpvid%3Af001091d-8db2-4ec4-acc1-c9aa863e9cb4%2Ctpp_buckets%3A668%232846%238114%231999&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22sceneId%22%3A%228500%22%2C%22fromPage%22%3A%22recommend%22%7D&pdp_npi=6%40dis%21USD%2145.69%2145.69%21%21%21302.58%21302.58%21%402101de2517962679021698785e0fd3%2112000058461525871%21rec%21US%21%21ABX%211%210%21n_tag%3A-29910%3Bd%3Ab46aa6cd%3Bm03_new_user%3A-29895&utparam-url=scene%3AstoreRecommendH5%7Cquery_from%3A%7Cx_object_id%3A1005012476024437%7C_p_origin_prod%3A&m_page_id=nzxzhgiykkscaa0f1a239e907b3dec262f31ca4100)
+
+
+- [Sky View Tents](https://skyviewtents.com/) - looks interesting, but RISKY.
+
+- [Springbar Compact](https://springbar.com/products/compact) Canvas Tent
 
 ## Pictures
 
