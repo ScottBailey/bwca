@@ -65,11 +65,14 @@ Which maps? Which apps?
 
 Thwart bag/map case (see CCS below, pathfinder and original).
 
+Probably everyone will want a map. in order to easily see it while paddling, a map case is warranted. the CCS Pathfinder looks like it might work well. 
+
+Having an app like onx on phones with maps downloaded ahead of time can be very helpful if a portage landing is hard to find.
 
 
 ## Campsites
 
-
+Camping is only allowed at specific camp sites. 
 
 
 ## Gear
@@ -78,12 +81,14 @@ Thwart bag/map case (see CCS below, pathfinder and original).
 
 Make sure to have a good sun/rain hat. Apply permetherin to everything. Everything.
 
+Around camp, the more pockets the better.
+
 
 ### Footwear
 
 There are SOOO many opinions about footwear and there is NO obvious answer.
 
-We are going to need to wet foot entry and exit boats. And portage trails can be wet and muddy.
+We are going to need to wet foot on entry and exit of boats. And portage trails can be wet and muddy.
 
 For a shoulder season or later trip with cooler temperatures an old school pair of LLBean Hunting Shoes (or similar)
 with wool socks seems like a good choice.
@@ -124,12 +129,15 @@ I've actually been considering single wall and cotton tents to reduce that pain,
 justify the weight. Though I *might* reconsider this. It may be worth an extra portage trip to have a really comfortable
 shelter.
 
-Also worth checking out: Sky View Tents.
+
+Interesting: Sky View Tents. But probably not that good. 
+
+I'm thinking I'll pick up a Lanshan 2 Pro and try that out. It's an ultralight single wall tent.
 
 
 ### Bug House / Tarps
 
-Having a bug house _could_ be nice. I'd go for cheap and light from Amazon or maybe Aliexpress.
+Having a bug house _could_ be nice. I'd go for cheap and light from ~~Amazon or maybe~~ Aliexpress.
 
 Having a large tarp could be nice. I think I'd go for a better quality here, maybe CCS.
 
